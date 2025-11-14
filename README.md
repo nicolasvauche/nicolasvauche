@@ -25,7 +25,7 @@ Formation & accompagnement.
 
 ### 🔹 Développement & Frameworks
 
-PHP (Symfony 7) · JavaScript (React, Node.js) · Python · SQL / NoSQL · API REST & GraphQL
+PHP (Symfony) · JavaScript (React / Next, Node.js / Nest) · Python (FastApi, Django) · SQL / NoSQL · API REST & GraphQL
 
 ### 🔹 Architecture & Méthodes
 
